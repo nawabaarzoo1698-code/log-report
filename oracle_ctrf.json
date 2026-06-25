@@ -1,0 +1,14 @@
+{
+  "format_version": "0.1",
+  "reward": 1,
+  "output_files": [
+    "\\app\\report.json"
+  ],
+  "checks": [
+    {
+      "name": "report_validation",
+      "status": "pass",
+      "message": "report.json contains the expected summary values computed from /app/access.log"
+    }
+  ]
+}

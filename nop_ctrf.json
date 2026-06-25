@@ -1,0 +1,14 @@
+{
+  "format_version": "0.1",
+  "reward": 0,
+  "output_files": [
+    "\\app\\report.json"
+  ],
+  "checks": [
+    {
+      "name": "report_validation",
+      "status": "fail",
+      "message": "report.json not found"
+    }
+  ]
+}
